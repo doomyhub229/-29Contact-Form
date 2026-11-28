@@ -46,8 +46,8 @@ Users are able to:
 
 ### Links
 
-- Solution URL: [GitHub Repository](ADD_REPOSITORY_URL)
-- Live Site URL: [Live Demo](ADD_LIVE_SITE_URL)
+- Solution URL: [GitHub Repository](https://github.com/doomyhub229/-29Contact-Form)
+- Live Site URL: [Live Demo](https://doomyhub229.github.io/-29Contact-Form/)
 
 ## My Process
 
